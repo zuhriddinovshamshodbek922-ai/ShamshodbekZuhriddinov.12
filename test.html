@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation bar</title>
+    <link rel="stylesheet" href="shamshod/CSS/style - navigation bar.css">
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        text-decoration: none;
+        list-style: none;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        width: 100%;
+    }
+
+    header {
+        background: teal;
+        padding: 20px 9%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    .furniture {
+        font-size: 20px;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: white;
+        margin-top: 25px;
+        margin-left: -800px;
+    }
+
+    .logo {
+        font-size: 30px;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: white;
+        margin-left: -320px;
+        margin-top: -40px;
+    }
+
+    li {
+        display: inline-block;
+    }
+
+    li a {
+        color: white;
+        font-size: 18px;
+        font-weight: 400;
+        margin-right: 25px;
+    }
+
+    li a:hover {
+        color: black;
+    }
+
+    button {
+        width: 90px;
+        background-color: black;
+        color: white;
+        font-size: 16px;
+        font-weight: 400;
+        margin-left: 10px;
+        padding: 10px;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #373737;
+
+    }
+
+    main {
+        margin-top: 80px;
+    }
+
+    .first {
+        /* margin-top: 120px; */
+        background-attachment: fixed;
+    }
+
+    /* .lodestar{
+        height: 10%;
+        width: 10%;
+    } */
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 300px;
+        width: 300px;
+        border-radius: 20%;
+        background-color: teal;
+        position: absolute;
+        bottom: 30px;
+        left: 30px;
+    }
+
+    .card {
+        background: transparent;
+
+        padding: 30px;
+        border-radius: 12px;
+        max-width: 400px;
+        text-align: center;
+    }
+
+    small,
+    h2,
+    p {
+        color: white;
+    }
+
+    h2 {
+        margin: 15px 0;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 25px;
+        background-color: black;
+        /* Tugma qora */
+        color: white;
+        /* Tugma yozuvi oq */
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background-color: #373737;
+    }
+
+    .browse {
+        margin-top: 60px;
+        text-align: center;
+        font-size: 18px;
+        font-weight: 100;
+
+    }
+</style>
+
+<body>
+    <header>
+        <span class="lodestar">
+            <img src="image/ChatGPT Image 26 авг. 2025 г., 21_52_27.png" height="70px" width="70px" alt="">
+        </span>
+        <a href="#" class="logo">Lodestar</a><br>
+        <a href="#" class="furniture">Furniture</a>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Costly and inexpensive</a></li>
+            <li><a href="#">Contact</a></li>
+            <button type="button">Sign in</button>
+            <button type="button">Log in</button>
+            </span>
+        </ul>
+    </header>
+    <span class="first">
+        <img src="Screenshots/mebel1.png" height="99%" width="100%" alt="">
+    </span>
+
+    <div class="container">
+        <div class="card">
+            <small>New Arrival</small>
+            <h2>Discover Our New Collection</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Commodi veritatis quas voluptatem amet atque.
+            </p>
+            <a href="checkout.html" class="btn">BUY NOW</a>
+        </div>
+    </div>
+    <span class="browse">
+
+            <h1><b>Browse The Range</b></h1>
+            <h5>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</h5>
+
+    </span>
+
+<img src="Screenshots/Screenshot 2025-08-31 100823.png" width="1500vh" alt="">
+<a href="Dining"></a>
+
+</body>
+
+</html>
